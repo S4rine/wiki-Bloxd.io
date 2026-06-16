@@ -1,0 +1,241 @@
+/* =========================
+   BLOXD WIKI - PRO UI
+   Minecraft / Wiki Style Clean
+   ========================= */
+
+:root{
+    --bg:#0f172a;
+    --panel:#111827;
+    --card:#1f2937;
+    --text:#f8fafc;
+    --muted:#94a3b8;
+    --accent:#22c55e;
+    --accent2:#16a34a;
+    --border:rgba(255,255,255,0.08);
+}
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: radial-gradient(circle at top, #1e293b, #0f172a);
+    color:var(--text);
+    line-height:1.6;
+}
+
+/* =========================
+   HEADER
+   ========================= */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(17,24,39,0.9);
+    backdrop-filter: blur(10px);
+    border-bottom:1px solid var(--border);
+    padding:15px 30px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.logo h1{
+    font-size:1.4rem;
+    font-weight:800;
+}
+
+/* NAV */
+nav{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:var(--muted);
+    text-decoration:none;
+    padding:8px 12px;
+    border-radius:10px;
+    transition:0.2s;
+    font-weight:600;
+}
+
+nav a:hover{
+    background:var(--card);
+    color:white;
+}
+
+/* BUTTON */
+button{
+    background:var(--accent);
+    color:white;
+    border:none;
+    padding:10px 14px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:700;
+    transition:0.2s;
+}
+
+button:hover{
+    background:var(--accent2);
+    transform:translateY(-1px);
+}
+
+/* =========================
+   HERO
+   ========================= */
+
+.hero{
+    text-align:center;
+    padding:70px 20px 40px;
+}
+
+.hero h2{
+    font-size:3rem;
+    font-weight:900;
+}
+
+.hero p{
+    max-width:700px;
+    margin:10px auto;
+    color:var(--muted);
+}
+
+/* =========================
+   SEARCH
+   ========================= */
+
+.search-section{
+    max-width:800px;
+    margin:20px auto;
+    padding:0 20px;
+}
+
+#searchInput{
+    width:100%;
+    padding:14px;
+    border-radius:12px;
+    border:1px solid var(--border);
+    background:var(--panel);
+    color:white;
+    outline:none;
+}
+
+/* =========================
+   CARDS
+   ========================= */
+
+.articles{
+    width:90%;
+    max-width:1100px;
+    margin:30px auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:linear-gradient(180deg,var(--card),var(--panel));
+    border:1px solid var(--border);
+    padding:20px;
+    border-radius:16px;
+    transition:0.2s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    border-color:var(--accent);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.card p{
+    color:var(--muted);
+}
+
+/* =========================
+   SECTIONS (WIKI BLOCKS)
+   ========================= */
+
+.leaderboard,
+.favorites{
+    width:90%;
+    max-width:1100px;
+    margin:30px auto;
+    padding:20px;
+
+    background:rgba(17,24,39,0.7);
+    border:1px solid var(--border);
+    border-radius:16px;
+}
+
+h2{
+    margin-bottom:15px;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:12px;
+}
+
+th, td{
+    padding:12px;
+    border-bottom:1px solid var(--border);
+}
+
+th{
+    text-align:left;
+    color:var(--muted);
+}
+
+/* FAVORIS */
+#favoritesList{
+    list-style:none;
+}
+
+#favoritesList li{
+    background:var(--panel);
+    padding:10px;
+    margin:8px 0;
+    border-radius:10px;
+    display:flex;
+    justify-content:space-between;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    color:var(--muted);
+    border-top:1px solid var(--border);
+    margin-top:40px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .hero h2{
+        font-size:2rem;
+    }
+
+}
